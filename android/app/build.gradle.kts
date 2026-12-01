@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.my_sigma"
+    namespace ="com.mufinprobilling.app"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
